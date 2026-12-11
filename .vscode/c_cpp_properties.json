@@ -1,0 +1,17 @@
+{
+    "configurations": [
+        {
+            "name": "Mac",
+            "includePath": [
+                "${workspaceFolder}/**"
+            ],
+            "compilerPath": "/opt/homebrew/bin/gcc-16",
+            "compilerArgs": [
+                "-fopenmp"
+            ],
+            "cStandard": "c11",
+            "intelliSenseMode": "macos-gcc-arm64"
+        }
+    ],
+    "version": 4
+}

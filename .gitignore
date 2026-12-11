@@ -1,0 +1,21 @@
+# Datasets (download from SNAP, see README)
+1datum/
+*.txt
+*.edges
+*.csv
+!raw_timings.csv
+!environment.txt
+
+# Build artifacts & logs
+*.o
+*.out
+*.err
+*.e[0-9]*
+*.o[0-9]*
+bin/
+build/
+
+# Python & macOS junk
+.venv/
+__pycache__/
+.DS_Store

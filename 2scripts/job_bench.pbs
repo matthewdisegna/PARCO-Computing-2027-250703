@@ -1,0 +1,19 @@
+#!/bin/bash
+#PBS -N triangle_bench
+#PBS -o ./bench.out
+#PBS -e ./bench.err
+#PBS -q shortCPUQ
+#PBS -l walltime=03:00:00
+#PBS -l select=1:ncpus=96:mem=32gb
+#PBS -m abe
+#PBS -M matteo.disegna@studenti.unitn.it
+
+module load GCC/14.2.0
+cd $PBS_O_WORKDIR
+
+make clean && make CC=gcc
+
+export OMP_PLACES=cores
+export OMP_PROC_BIND=spread
+
+./2scripts/run_benchmarks.sh
